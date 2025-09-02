@@ -1,0 +1,19 @@
+{
+    // Visit https://aka.ms/tsconfig to read more about this file
+    "compilerOptions": {
+        "rootDir": "./src",
+        "outDir": "./dist",
+        "module": "commonjs",
+        "target": "es2020",
+        // Recommended Options
+        "strict": true,
+        "esModuleInterop": true,
+        // "verbatimModuleSyntax": true,
+        // "isolatedModules": true,
+        "noUncheckedSideEffectImports": true,
+        "exactOptionalPropertyTypes": true,
+        "noImplicitOverride": true,
+        // "moduleDetection": "force",
+        "skipLibCheck": true
+    }
+}
